@@ -1,0 +1,14 @@
+{
+  "pipelines": [
+    { "feature": "continous" },
+    { "feature": "search_trigger" },
+    { "feature": "query_decomposition" },
+    { "feature": "query_reduction" }
+  ],
+  "retrieval_type": {
+    "category": "hybrid",
+    "search_k": { "output": 5, "search": 5 },
+    "dense_embedding": { "score": 0.5 },
+    "sparse_embedding": { "score": 0.5 }
+  }
+}

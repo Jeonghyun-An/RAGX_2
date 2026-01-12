@@ -1,0 +1,76 @@
+{
+  "retrieval": {
+    "검색해줘": {
+      "vector": [
+        {
+          "id": 0,
+          "chunks": "\"continous\" }, { \"feature\": \"search_trigger\" }, { \"feature\": \"query_decomposition\" }, { \"feature\": \"query_reduction\" } ] } }",
+          "contents": "json\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJtaW5zZW9rIiwiY29tcGFueUlkIjoxLCJyb2xlIjoiY29tcGFueSIsImlhdCI6MTc0Mzk1MzYwNywiZXhwIjoxNzQzOTc1MjA3fQ.crOK556b6umdiND7Evk2933r-FosPPZYkkuhudaXcK0 json { \"name\": \"nnnnn nnn\", \"code\": { \"retrieval_type\": { \"category\": \"hybrid\", \"search_k\": { \"search\": 5, \"output\":\n5 }, \"dense_embedding\": { \"score\": 1.0 }, \"sparse_embedding\": { \"score\": 1.0 } }, \"pipelines\": [ { \"feature\":\n\"continous\" }, { \"feature\": \"search_trigger\" }, { \"feature\": \"query_decomposition\" }, { \"feature\": \"query_reduction\" }\n] } }",
+          "distance": 0.8945569396018982,
+          "element_ids": [0, 0, 1]
+        }
+      ],
+      "retrieval_evaluation": [
+        [
+          {
+            "link": "https://www.econovill.com/news/articleView.html?idxno=688600",
+            "title": "여승주 한화생명 대표 '3연임' 확정 < 보험/신용카드 < 금융·증권 ...",
+            "snippet": "한화생명은 20일 서울 여의도 한화생명 본관에서 열린 정기 주주총회에서 여 대표의 사내이사 재선임 안건을 의결했다고 밝혔다. 여 대표는 2019년 대표이사로 취임한 이후 2023년 9월 부회장으로 승진했다. 그룹 내 전략기획실, 한화투자증권 대표이사 등을 거쳐 주요 계열사에서 다양한 경영 경험을 쌓은 바 있다. 여 부회장은 이날 \"지난 한 해 동안 2조 원 이상의 신계약 계약서비스마진 (CSM)을 확보했다\"며 \"한화생명금융서비스, 피플라이프, 라이프랩 등 판매 자회사의 조직 확대와 제휴 확대로 외형 성장을 이어가고 있다\"고 말했다."
+          },
+          {
+            "link": "https://www.businesspost.co.kr/BP?command=article_view&num=373798",
+            "title": "[Who Is ?] 여승주 한화생명 대표이사 부회장 - 비즈니스포스트",
+            "snippet": "김동원 한화생명 사장(맨 왼쪽)과 존 리아디 리포그룹 대표(맨 오른쪽)가 2024년 5월3일 인도네시아 자카르타에서 열린 인도네시아 노부은행 주식매매계약 서명식에서 여승주 한화생명 대표이사 부회장(왼쪽 두 번째)과 아드리안 수헤르만 리포그룹 mpc ..."
+          },
+          {
+            "link": "https://www.fetv.co.kr/news/article.html?no=188182",
+            "title": "상장 보험사, 19일부터 릴레이 주총…한화家 Ceo '연임'",
+            "snippet": "한화생명, 현대해상 등 일부 보험사의 기존 대표이사 연임과 신임 대표이사 선임이 예정된 가운데 금융당국 출신을 비롯한 각계 전문가들을 새로운 사외이사로 영입할 예정이다. 임기가 만료되는 여성 사외이사들은 대부분 재선임돼 자리를 지킨다. 업계 유일의 여성 사외이사 2인 체제를 유지하는 삼성화재에서 첫 여성 이사회 의장이 탄생할지도 주목된다. 18일 보험업계에 따르면 삼성생명, 한화생명, 동양생명, 미래에셋생명, 삼성화재, DB손해보험, 현대해상, 한화손해보험 등 8개 주요 상장 생명·손해보험사는 오는 19일부터 27일까지 정기 주주총회를 개최할 예정이다."
+          },
+          {
+            "link": "https://www.bizwnews.com/news/articleView.html?idxno=98920",
+            "title": "[2025 주총] 한화생명, 여승주 대표 3연임…사내·사외이사 재선임 ...",
+            "snippet": "한화생명은 20일 정기 주주총회를 열어 여승주 대표이사의 사내이사 재선임을 통과시켰다. 김중원 한화생명 경영지원부문장과 신충호 보험부문장도 사내이사로 재선임됐다. 이인실 전 통계청장은 사외이사 및 감사위원에 재선임됐다. 이 밖에도 한화생명은 내부통제위원회를 신설하며 책무구조도를 도입키로 했다. 한화생명은 지난해 별도 기준 당기순이익이 전년 대비 17% 증가한 7206억원을 기록했다고 발표했다."
+          }
+        ]
+      ]
+    },
+    "한화 생명 대표 이름": {
+      "vector": [
+        {
+          "id": 0,
+          "chunks": ".crOK556b6umdiND7Evk2933r-FosPPZYkkuhudaXcK0",
+          "contents": "json\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJtaW5zZW9rIiwiY29tcGFueUlkIjoxLCJyb2xlIjoiY29tcGFueSIsImlhdCI6MTc0Mzk1MzYwNywiZXhwIjoxNzQzOTc1MjA3fQ.crOK556b6umdiND7Evk2933r-FosPPZYkkuhudaXcK0 json { \"name\": \"nnnnn nnn\", \"code\": { \"retrieval_type\": { \"category\": \"hybrid\", \"search_k\": { \"search\": 5, \"output\":\n5 }, \"dense_embedding\": { \"score\": 1.0 }, \"sparse_embedding\": { \"score\": 1.0 } }, \"pipelines\": [ { \"feature\":\n\"continous\" }, { \"feature\": \"search_trigger\" }, { \"feature\": \"query_decomposition\" }, { \"feature\": \"query_reduction\" }\n] } }",
+          "distance": 0.8928916454315186,
+          "element_ids": [0, 0, 1]
+        }
+      ],
+      "retrieval_evaluation": [
+        {
+          "link": "https://www.econovill.com/news/articleView.html?idxno=688600",
+          "title": "여승주 한화생명 대표 '3연임' 확정 < 보험/신용카드 < 금융·증권 ...",
+          "snippet": "한화생명은 20일 서울 여의도 한화생명 본관에서 열린 정기 주주총회에서 여 대표의 사내이사 재선임 안건을 의결했다고 밝혔다. 여 대표는 2019년 대표이사로 취임한 이후 2023년 9월 부회장으로 승진했다. 그룹 내 전략기획실, 한화투자증권 대표이사 등을 거쳐 주요 계열사에서 다양한 경영 경험을 쌓은 바 있다. 여 부회장은 이날 \"지난 한 해 동안 2조 원 이상의 신계약 계약서비스마진 (CSM)을 확보했다\"며 \"한화생명금융서비스, 피플라이프, 라이프랩 등 판매 자회사의 조직 확대와 제휴 확대로 외형 성장을 이어가고 있다\"고 말했다."
+        },
+        {
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=373798",
+          "title": "[Who Is ?] 여승주 한화생명 대표이사 부회장 - 비즈니스포스트",
+          "snippet": "김동원 한화생명 사장(맨 왼쪽)과 존 리아디 리포그룹 대표(맨 오른쪽)가 2024년 5월3일 인도네시아 자카르타에서 열린 인도네시아 노부은행 주식매매계약 서명식에서 여승주 한화생명 대표이사 부회장(왼쪽 두 번째)과 아드리안 수헤르만 리포그룹 mpc ..."
+        },
+        {
+          "link": "https://www.fetv.co.kr/news/article.html?no=188182",
+          "title": "상장 보험사, 19일부터 릴레이 주총…한화家 Ceo '연임'",
+          "snippet": "한화생명, 현대해상 등 일부 보험사의 기존 대표이사 연임과 신임 대표이사 선임이 예정된 가운데 금융당국 출신을 비롯한 각계 전문가들을 새로운 사외이사로 영입할 예정이다. 임기가 만료되는 여성 사외이사들은 대부분 재선임돼 자리를 지킨다. 업계 유일의 여성 사외이사 2인 체제를 유지하는 삼성화재에서 첫 여성 이사회 의장이 탄생할지도 주목된다. 18일 보험업계에 따르면 삼성생명, 한화생명, 동양생명, 미래에셋생명, 삼성화재, DB손해보험, 현대해상, 한화손해보험 등 8개 주요 상장 생명·손해보험사는 오는 19일부터 27일까지 정기 주주총회를 개최할 예정이다."
+        },
+        {
+          "link": "https://www.bizwnews.com/news/articleView.html?idxno=98920",
+          "title": "[2025 주총] 한화생명, 여승주 대표 3연임…사내·사외이사 재선임 ...",
+          "snippet": "한화생명은 20일 정기 주주총회를 열어 여승주 대표이사의 사내이사 재선임을 통과시켰다. 김중원 한화생명 경영지원부문장과 신충호 보험부문장도 사내이사로 재선임됐다. 이인실 전 통계청장은 사외이사 및 감사위원에 재선임됐다. 이 밖에도 한화생명은 내부통제위원회를 신설하며 책무구조도를 도입키로 했다. 한화생명은 지난해 별도 기준 당기순이익이 전년 대비 17% 증가한 7206억원을 기록했다고 발표했다."
+        }
+      ]
+    }
+  },
+  "continous_text": "한화 생명 대표 이름 + 검색해줘",
+  "search_trigger": "한화 생명 대표 이름 + 검색해줘",
+  "query_reduction": ["한화 생명 대표 이름", "검색해줘"],
+  "query_decomposition": ["한화 생명 대표 이름", "검색해줘"]
+}

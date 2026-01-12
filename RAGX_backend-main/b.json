@@ -1,0 +1,16 @@
+{
+  "chat": "solar-pro",
+  "pipelines": [
+    { "feature": "solar_continous" },
+    { "feature": "solar_query_reduction" },
+    { "feature": "gemma3_4b_search_trigger" },
+    { "feature": "gemma3_4b_query_decomposition" }
+  ],
+  "retrieval_type": {
+    "category": "dense",
+    "search_k": { "output": 3, "search": 3 },
+    "dense_embedding": { "score": 0.5 },
+    "sparse_embedding": { "score": 0.5 }
+  },
+  "retrieval_evaluation": "solar-pro"
+}
